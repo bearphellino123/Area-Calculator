@@ -1,1 +1,47 @@
-
+<!DOCTYPE html>
+<html>
+<style>
+body{
+background-Color : Black;
+color : Red;
+text-shadow : 0 0 10px Red;
+padding : 20px;
+}
+button{
+background-Color : Black;
+color : Red;
+text-shadow : 0 0 5px Red;
+border : 2px solid Red;
+border-radius : 20px;
+}
+input{
+background-Color : Black;
+color : Red;
+border : 2px solid Red;
+border-radius : 20px;
+}
+#Area{
+color : LimeGreen;
+text-shadow : 0 0 10px LimeGreen;
+} 
+</style>
+<h1>Area calculator📏</h1>
+<br><input id="Length" type="number" placeholder="Length... (m)"> 
+<br><input id="Width" type="number" placeholder="Width...(m)">
+<br><br><button onclick="Calcola()">Calculate</button>
+<p id="Area"></p>
+<script>
+function Calcola() {
+let leng = document.getElementById('Length').value;
+let wid = document.getElementById('Width').value;
+if (leng === "") {
+return;
+}
+if (wid === "") {
+return;
+}
+let risultato = leng * wid;
+document.getElementById('Area').innerHTML = risultato.toFixed(2) + " m²"
+}
+</script>
+</html>
